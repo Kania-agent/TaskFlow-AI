@@ -1,0 +1,10 @@
+{
+  "name": "taskflow-ai",
+  "version": "1.0.0",
+  "description": "AI-powered project management platform",
+  "main": "index.html",
+  "scripts": { "start": "npx serve ." },
+  "keywords": ["project-management", "kanban", "ai", "sprint-planning"],
+  "author": "Kania-agent",
+  "license": "MIT"
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow AI - Intelligent Project Management</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <nav class="sidebar">
+    <div class="logo">⚡ TaskFlow AI</div>
+    <ul>
+      <li class="active">📋 Board</li>
+      <li>📊 Analytics</li>
+      <li>📅 Sprint</li>
+      <li>👥 Team</li>
+      <li>🤖 AI Insights</li>
+      <li>⚙️ Settings</li>
+    </ul>
+    <div class="ai-assistant">
+      <div class="ai-header">🤖 AI Assistant</div>
+      <div class="ai-msg">Sprint velocity is 15% higher than last week. Consider adding the auth refactor task to this sprint.</div>
+    </div>
+  </nav>
+  <main class="content">
+    <header>
+      <div class="header-left">
+        <h1>Sprint 24 - Product Dashboard</h1>
+        <span class="sprint-dates">May 19 - Jun 2, 2026</span>
+      </div>
+      <div class="header-actions">
+        <div class="search-box"><input type="text" placeholder="Search tasks..."/></div>
+        <button class="btn-primary">+ Add Task</button>
+      </div>
+    </header>
+    <div class="sprint-stats">
+      <div class="ss"><span class="ss-num">34</span><span>Total</span></div>
+      <div class="ss"><span class="ss-num done">12</span><span>Done</span></div>
+      <div class="ss"><span class="ss-num prog">8</span><span>In Progress</span></div>
+      <div class="ss"><span class="ss-num todo">14</span><span>To Do</span></div>
+      <div class="ss"><span class="ss-num">87%</span><span>Velocity</span></div>
+    </div>
+    <div class="board">
+      <div class="column">
+        <div class="col-header todo-h">📥 Backlog <span class="count">6</span></div>
+        <div class="task-card"><div class="task-tag feature">Feature</div><div class="task-title">User profile customization</div><div class="task-meta"><span>🟡 Medium</span><span>3 pts</span></div><div class="task-assignee">AK</div></div>
+        <div class="task-card"><div class="task-tag feature">Feature</div><div class="task-title">Export reports to PDF</div><div class="task-meta"><span>🟢 Low</span><span>2 pts</span></div><div class="task-assignee">MR</div></div>
+        <div class="task-card"><div class="task-tag tech-debt">Tech Debt</div><div class="task-title">Migrate auth to OAuth2</div><div class="task-meta"><span>🔴 High</span><span>8 pts</span></div><div class="task-assignee">DS</div></div>
+        <div class="task-card"><div class="task-tag feature">Feature</div><div class="task-title">Dark mode toggle</div><div class="task-meta"><span>🟢 Low</span><span>1 pt</span></div><div class="task-assignee">JL</div></div>
+      </div>
+      <div class="column">
+        <div class="col-header prog-h">🔄 In Progress <span class="count">4</span></div>
+        <div class="task-card highlight"><div class="task-tag feature">Feature</div><div class="task-title">Dashboard redesign v3</div><div class="task-meta"><span>🔴 High</span><span>5 pts</span></div><div class="progress-bar"><div style="width:65%"></div></div><div class="task-assignee">AK</div></div>
+        <div class="task-card"><div class="task-tag bug">Bug</div><div class="task-title">Fix timezone offset in reports</div><div class="task-meta"><span>🟡 Medium</span><span>2 pts</span></div><div class="progress-bar"><div style="width:30%"></div></div><div class="task-assignee">DS</div></div>
+        <div class="task-card"><div class="task-tag feature">Feature</div><div class="task-title">API rate limiting middleware</div><div class="task-meta"><span>🟡 Medium</span><span>3 pts</span></div><div class="progress-bar"><div style="width:80%"></div></div><div class="task-assignee">MR</div></div>
+      </div>
+      <div class="column">
+        <div class="col-header review-h">👀 Review <span class="count">3</span></div>
+        <div class="task-card"><div class="task-tag feature">Feature</div><div class="task-title">Notification preferences UI</div><div class="task-meta"><span>🟢 Low</span><span>2 pts</span></div><div class="task-assignee">JL</div></div>
+        <div class="task-card"><div class="task-tag bug">Bug</div><div class="task-title">Memory leak in WebSocket handler</div><div class="task-meta"><span>🔴 High</span><span>3 pts</span></div><div class="task-assignee">DS</div></div>
+      </div>
+      <div class="column">
+        <div class="col-header done-h">✅ Done <span class="count">12</span></div>
+        <div class="task-card done-card"><div class="task-tag feature">Feature</div><div class="task-title">User onboarding flow</div><div class="task-meta"><span>🟡 Medium</span><span>5 pts</span></div><div class="task-assignee">AK</div></div>
+        <div class="task-card done-card"><div class="task-tag feature">Feature</div><div class="task-title">Search with filters</div><div class="task-meta"><span>🟢 Low</span><span>2 pts</span></div><div class="task-assignee">MR</div></div>
+        <div class="task-card done-card"><div class="task-tag bug">Bug</div><div class="task-title">Fix mobile responsive layout</div><div class="task-meta"><span>🟡 Medium</span><span>1 pt</span></div><div class="task-assignee">JL</div></div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
